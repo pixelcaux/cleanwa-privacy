@@ -3,83 +3,135 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Politique de confidentialite CleanWA</title>
+  <meta name="description" content="Politique de confidentialité de NettoyeurMedia : sélection manuelle des documents, traitement local, sans publicité ni collecte de données.">
+  <meta name="color-scheme" content="light">
+  <title>Politique de confidentialité — NettoyeurMedia</title>
   <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
-      color: #1f2933;
-      background: #f7f9fb;
+    :root {
+      color-scheme: light;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #252b3b;
+      background: #f5f6fb;
+      line-height: 1.75;
     }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 48px 20px; }
     main {
-      max-width: 860px;
+      max-width: 840px;
       margin: 0 auto;
-      padding: 40px 20px;
-      background: #ffffff;
-      min-height: 100vh;
+      background: #fff;
+      border: 1px solid #e2e5f0;
+      border-radius: 24px;
+      overflow: hidden;
     }
-    h1, h2 {
-      color: #111827;
-      line-height: 1.25;
+    header {
+      padding: 40px 44px 32px;
+      border-top: 6px solid #6355ce;
+      background: linear-gradient(120deg, #f0f4ff, #f6f0ff);
+    }
+    .app-name {
+      margin: 0 0 12px;
+      color: #4e43a9;
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: .025em;
     }
     h1 {
-      font-size: 32px;
-      margin-bottom: 8px;
+      margin: 0 0 16px;
+      color: #222842;
+      font-size: clamp(1.8rem, 5vw, 2.5rem);
+      line-height: 1.2;
+      overflow-wrap: anywhere;
     }
-    h2 {
-      font-size: 22px;
-      margin-top: 32px;
+    .updated { margin: 0; color: #515a73; font-size: .95rem; }
+    .content { padding: 28px 44px 40px; }
+    .intro { margin-top: 0; font-size: 1.1rem; }
+    .summary {
+      padding: 18px 22px;
+      margin: 24px 0 32px;
+      border-left: 4px solid #6355ce;
+      border-radius: 0 12px 12px 0;
+      background: #f5f3ff;
     }
-    .date {
-      color: #52616b;
-      margin-bottom: 32px;
+    .summary p { margin: 0; }
+    section + section { margin-top: 30px; }
+    h2 { margin: 0 0 12px; color: #363169; font-size: 1.25rem; line-height: 1.4; }
+    p { margin: 0 0 16px; }
+    p:last-child { margin-bottom: 0; }
+    a { color: #4233a7; text-underline-offset: 3px; overflow-wrap: anywhere; }
+    a:hover { color: #2454b6; }
+    a:focus-visible { outline: 3px solid #6355ce; outline-offset: 4px; border-radius: 2px; }
+    footer { margin-top: 36px; padding-top: 20px; border-top: 1px solid #e2e5f0; color: #515a73; font-size: .9rem; }
+    @media (max-width: 540px) {
+      body { padding: 16px 12px; }
+      main { border-radius: 16px; }
+      header { padding: 28px 22px 24px; }
+      .content { padding: 24px 22px 28px; }
+    }
+    @media print {
+      body { padding: 0; background: #fff; font-size: 11pt; }
+      main { max-width: none; border: 0; border-radius: 0; }
+      header, .content { padding: 16px 0; }
+      header, .summary { background: #fff; }
+      h2 { break-after: avoid; }
+      p { orphans: 3; widows: 3; }
     }
   </style>
 </head>
 <body>
   <main>
-    <h1>Politique de confidentialite CleanWA</h1>
-    <p class="date">Derniere mise a jour : 2026-05-13</p>
+    <header>
+      <p class="app-name">NettoyeurMedia</p>
+      <h1>Politique de confidentialité</h1>
+      <p class="updated">Dernière mise à jour : <time datetime="2026-11-02">2 novembre 2026</time></p>
+    </header>
 
-    <p>CleanWA est editee par pixelcaux.com.</p>
+    <div class="content">
+      <p class="intro">NettoyeurMedia permet d’examiner des documents choisis manuellement puis de demander leur suppression. L’application fonctionne localement, sans compte et sans publicité.</p>
+      <p>Éditeur : <strong>Pixelcaux</strong> — <a href="https://pixelcaux.com">pixelcaux.com</a>.</p>
 
-    <h2>Donnees traitees par l'application</h2>
-    <p>
-      CleanWA analyse localement les medias WhatsApp presents sur l'appareil afin de vous aider
-      a identifier les fichiers volumineux et les doublons. Les fichiers analyses restent sur
-      votre appareil. L'application ne les envoie pas a pixelcaux.com.
-    </p>
+      <aside class="summary" aria-label="Les engagements de NettoyeurMedia">
+        <p><strong>Vos fichiers restent sous votre contrôle.</strong> Aucune collecte de données personnelles, aucune publicité et aucun envoi de fichiers sur Internet par l’application.</p>
+      </aside>
 
-    <h2>Publicites AdMob</h2>
-    <p>
-      CleanWA utilise Google AdMob pour afficher des publicites interstitielles apres certaines
-      actions terminees, comme une suppression de fichiers. Google Mobile Ads peut collecter et
-      partager des donnees necessaires a la publicite, a l'analyse, a la mesure de performance et
-      a la prevention de la fraude, notamment l'adresse IP, des interactions avec l'application,
-      des informations de diagnostic et des identifiants de l'appareil.
-    </p>
-    <p>
-      Dans les regions ou le consentement est requis, CleanWA affiche le message de consentement
-      Google User Messaging Platform avant de demander des publicites. Vous pouvez modifier vos
-      choix depuis le menu de l'application lorsque l'option est disponible.
-    </p>
+      <section aria-labelledby="acces">
+        <h2 id="acces">1. Accès aux documents</h2>
+        <p>Vous ouvrez le sélecteur officiel Android et choisissez explicitement les documents. L’application n’analyse pas automatiquement le téléphone, ne surveille aucun dossier et ne demande aucune autorisation générale d’accès au stockage.</p>
+        <p>Elle lit uniquement les informations nécessaires à la liste : nom et taille des documents sélectionnés. Elle ne copie ni ne téléverse leur contenu.</p>
+      </section>
 
-    <h2>Permissions Android</h2>
-    <p>
-      CleanWA demande l'acces aux fichiers medias et, sur certaines versions Android, l'acces a
-      tous les fichiers pour scanner les dossiers WhatsApp. Cette permission sert uniquement a
-      afficher, selectionner et supprimer les fichiers que vous choisissez dans l'application.
-    </p>
+      <section aria-labelledby="conservation">
+        <h2 id="conservation">2. Conservation de la sélection</h2>
+        <p>La liste et les identifiants d’accès aux documents (URI) sont conservés en mémoire pendant la session. Ils ne sont pas enregistrés par l’application et aucun droit d’accès persistant n’est demandé. La fermeture du processus de l’application efface la liste.</p>
+        <p>Le bouton <strong>« Vider la liste »</strong> retire les éléments de la session sans supprimer les fichiers.</p>
+      </section>
 
-    <h2>Contact</h2>
-    <p>Pour toute question relative a la confidentialite, contactez pixelcaux.com.</p>
+      <section aria-labelledby="suppression">
+        <h2 id="suppression">3. Suppression des documents</h2>
+        <p>Vous pouvez décocher chaque document. Aucune suppression n’est demandée avant votre confirmation explicite.</p>
+        <p>L’opération utilise les mécanismes Android du fournisseur de documents. Elle peut être irréversible. Un fichier protégé ou un fournisseur qui refuse l’opération produit un message d’échec.</p>
+        <p>Seules les suppressions confirmées comme réussies sont annoncées comme telles. Si le résultat est indisponible, l’application indique que la suppression n’est pas confirmée et vous invite à vérifier le document avant de réessayer.</p>
+      </section>
 
-    <h2>Revocation du consentement</h2>
-    <p>
-      Les utilisateurs situes dans l'EEE, au Royaume-Uni ou en Suisse peuvent rouvrir les choix de
-      confidentialite depuis le menu de CleanWA lorsque cette option est requise par Google UMP.
-    </p>
+      <section aria-labelledby="donnees">
+        <h2 id="donnees">4. Données, publicité et réseau</h2>
+        <p>NettoyeurMedia ne collecte aucune donnée personnelle, n’intègre aucun SDK publicitaire ou analytique, ne conserve aucun historique de fichiers et n’envoie aucun fichier sur Internet.</p>
+        <p>Le traitement des documents locaux fonctionne hors ligne. L’application ne dispose pas de permission Internet.</p>
+      </section>
+
+      <section aria-labelledby="fournisseurs">
+        <h2 id="fournisseurs">5. Fournisseurs de documents tiers</h2>
+        <p>Le sélecteur demande de privilégier les documents locaux. Android peut néanmoins proposer des fournisseurs tiers, notamment des services cloud, dont le fonctionnement et la politique de confidentialité sont indépendants.</p>
+        <p>Si vous choisissez un tel document, son fournisseur peut utiliser son propre réseau et synchroniser une suppression sur d’autres appareils. NettoyeurMedia ne contrôle pas ces services.</p>
+      </section>
+
+      <section aria-labelledby="contact">
+        <h2 id="contact">6. Contact</h2>
+        <p>Pour toute question relative à cette politique de confidentialité, vous pouvez contacter l’éditeur à l’adresse : <a href="mailto:contact@pixelcaux.com">contact@pixelcaux.com</a>.</p>
+      </section>
+
+      <footer>NettoyeurMedia · Pixelcaux</footer>
+    </div>
   </main>
 </body>
 </html>
